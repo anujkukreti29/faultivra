@@ -1,0 +1,5 @@
+id = "cascading-incident-recovery"
+version = "1.0.0"
+category = "cascading"
+instruction = "Restore disabled processing, accurate amount calculation, and duplicate-safe receipt writes while preserving original items."
+efficiency_budget_sec = 90.0

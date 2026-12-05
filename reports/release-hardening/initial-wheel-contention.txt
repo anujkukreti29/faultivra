@@ -1,0 +1,34 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/stablework/AgentForge
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: agentforge-local
+  Building wheel for agentforge-local (pyproject.toml): started
+  Building wheel for agentforge-local (pyproject.toml): finished with status 'done'
+  Created wheel for agentforge-local: filename=agentforge_local-1.0.0rc2-py3-none-any.whl size=89094 sha256=7710f3698f3588a042fb598897c1d78ac9bb73af966418052abf68c7bf2ade79
+  Stored in directory: /tmp/pip-ephem-wheel-cache-hkok7rn0/wheels/70/02/de/1716ac3779ef434e375f5b51a99c4f2ee95ed0d2cbe7b2d837
+Successfully built agentforge-local
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/stable-evidence/wheel/wheels/agentforge_local-1.0.0rc2-py3-none-any.whl
+Installing collected packages: agentforge-local
+Successfully installed agentforge-local-1.0.0rc2
+Traceback (most recent call last):
+  File "/mnt/data/stablework/AgentForge/scripts/wheel_smoke.py", line 28, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/data/stablework/AgentForge/scripts/wheel_smoke.py", line 23, in main
+    r=subprocess.run([str(py),'-I','-c',code],cwd=d,env=env,text=True,capture_output=True,timeout=60)
+  File "/usr/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 2129, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1269, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['/tmp/af-wheel-531lanxj/venv/bin/python', '-I', '-c', "import json, pathlib, agentforge\nfrom agentforge.tasks import registry\nfrom agentforge.engine import run_episode\np=pathlib.Path(agentforge.__file__).parent\nassert len(registry())==15\nassert (p/'dashboard.html').is_file() and (p/'rl_reference.json').is_file()\nr=run_episode('configuration-drift-recovery','oracle',17,'native','smoke-runs')\nassert r['strict_success'] is True and r['status']=='COMPLETED',r\nprint(json.dumps({'version':agentforge.__version__,'task_count':len(registry()),'installed_from':str(p),'episode':r}))"]' timed out after 60 seconds

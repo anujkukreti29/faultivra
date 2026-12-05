@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "failure-analysis",
+    "records": 9,
+    "sha256": "229e6f07d3a1b561fbdb427d9ca22848170d73eeff5d721a5bbb2742c768dd90",
+    "file": "reports/release-hardening/training-corpus/failure-analysis.jsonl",
+    "source": "existing RC2 recorded episodes, revalidated file integrity only"
+  },
+  {
+    "kind": "offline-rl",
+    "records": 27,
+    "sha256": "07f1e942d15ffd62dfa761f9cb11dfcbe593c8ce46353cda32bbe704af1e4426",
+    "file": "reports/release-hardening/training-corpus/offline-rl.jsonl",
+    "source": "existing RC2 recorded episodes, revalidated file integrity only"
+  },
+  {
+    "kind": "preference",
+    "records": 9,
+    "sha256": "be37a87edc8b5f33c99847e919dcd00b633ebae436776670ef1cebe75f100ff9",
+    "file": "reports/release-hardening/training-corpus/preference.jsonl",
+    "source": "existing RC2 recorded episodes, revalidated file integrity only"
+  },
+  {
+    "kind": "sft",
+    "records": 18,
+    "sha256": "4afd69eeda02a4919ddb0869c6f59a33889ea8fa5067c1194dcb6c499e37557c",
+    "file": "reports/release-hardening/training-corpus/sft.jsonl",
+    "source": "existing RC2 recorded episodes, revalidated file integrity only"
+  }
+]

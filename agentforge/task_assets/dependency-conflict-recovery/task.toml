@@ -1,0 +1,5 @@
+id = "dependency-conflict-recovery"
+version = "1.0.0"
+category = "dependency"
+instruction = "Restore offline dependency compatibility. Pin the compatible local wheel in requirements.txt; preserve dynamic item responses and data."
+efficiency_budget_sec = 90.0

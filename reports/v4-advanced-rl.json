@@ -1,0 +1,503 @@
+[
+  {
+    "experiment": "multi-fault partial observation simulator",
+    "training_seed": 7,
+    "training_episodes": 12000,
+    "training_seconds": 0.3092131700000209,
+    "heldout_scenarios_per_split": 300,
+    "evaluation_seed_start": 1099511627776,
+    "train_masks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "unseen_mask": 7,
+    "policy_states": 118,
+    "evaluation": {
+      "learned": {
+        "seen-combinations": {
+          "successes": 290,
+          "episodes": 300,
+          "success_rate": 0.9666666666666667,
+          "mean_return": 0.8466333333333333,
+          "mean_steps": 7.28
+        },
+        "unseen-triple-fault": {
+          "successes": 224,
+          "episodes": 300,
+          "success_rate": 0.7466666666666667,
+          "mean_return": 0.3017666666666666,
+          "mean_steps": 10.426666666666666
+        }
+      },
+      "scripted": {
+        "seen-combinations": {
+          "successes": 300,
+          "episodes": 300,
+          "success_rate": 1.0,
+          "mean_return": 0.87,
+          "mean_steps": 5
+        },
+        "unseen-triple-fault": {
+          "successes": 300,
+          "episodes": 300,
+          "success_rate": 1.0,
+          "mean_return": 1.2,
+          "mean_steps": 5
+        }
+      },
+      "random": {
+        "seen-combinations": {
+          "successes": 8,
+          "episodes": 300,
+          "success_rate": 0.02666666666666667,
+          "mean_return": -1.3010166666666667,
+          "mean_steps": 7.066666666666666
+        },
+        "unseen-triple-fault": {
+          "successes": 2,
+          "episodes": 300,
+          "success_rate": 0.006666666666666667,
+          "mean_return": -1.33155,
+          "mean_steps": 6.966666666666667
+        }
+      }
+    },
+    "learning_curve": [
+      {
+        "episode": 500,
+        "success_rate": 0.094
+      },
+      {
+        "episode": 1000,
+        "success_rate": 0.18
+      },
+      {
+        "episode": 1500,
+        "success_rate": 0.2
+      },
+      {
+        "episode": 2000,
+        "success_rate": 0.242
+      },
+      {
+        "episode": 2500,
+        "success_rate": 0.27
+      },
+      {
+        "episode": 3000,
+        "success_rate": 0.35
+      },
+      {
+        "episode": 3500,
+        "success_rate": 0.368
+      },
+      {
+        "episode": 4000,
+        "success_rate": 0.428
+      },
+      {
+        "episode": 4500,
+        "success_rate": 0.47
+      },
+      {
+        "episode": 5000,
+        "success_rate": 0.55
+      },
+      {
+        "episode": 5500,
+        "success_rate": 0.576
+      },
+      {
+        "episode": 6000,
+        "success_rate": 0.544
+      },
+      {
+        "episode": 6500,
+        "success_rate": 0.65
+      },
+      {
+        "episode": 7000,
+        "success_rate": 0.656
+      },
+      {
+        "episode": 7500,
+        "success_rate": 0.662
+      },
+      {
+        "episode": 8000,
+        "success_rate": 0.722
+      },
+      {
+        "episode": 8500,
+        "success_rate": 0.73
+      },
+      {
+        "episode": 9000,
+        "success_rate": 0.804
+      },
+      {
+        "episode": 9500,
+        "success_rate": 0.83
+      },
+      {
+        "episode": 10000,
+        "success_rate": 0.846
+      },
+      {
+        "episode": 10500,
+        "success_rate": 0.884
+      },
+      {
+        "episode": 11000,
+        "success_rate": 0.888
+      },
+      {
+        "episode": 11500,
+        "success_rate": 0.884
+      },
+      {
+        "episode": 12000,
+        "success_rate": 0.872
+      }
+    ],
+    "policy_frozen_during_evaluation": true
+  },
+  {
+    "experiment": "multi-fault partial observation simulator",
+    "training_seed": 23,
+    "training_episodes": 12000,
+    "training_seconds": 0.3036448830000609,
+    "heldout_scenarios_per_split": 300,
+    "evaluation_seed_start": 1099511627776,
+    "train_masks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "unseen_mask": 7,
+    "policy_states": 115,
+    "evaluation": {
+      "learned": {
+        "seen-combinations": {
+          "successes": 297,
+          "episodes": 300,
+          "success_rate": 0.99,
+          "mean_return": 0.90435,
+          "mean_steps": 6.766666666666667
+        },
+        "unseen-triple-fault": {
+          "successes": 274,
+          "episodes": 300,
+          "success_rate": 0.9133333333333333,
+          "mean_return": 0.8976666666666666,
+          "mean_steps": 7.833333333333333
+        }
+      },
+      "scripted": {
+        "seen-combinations": {
+          "successes": 300,
+          "episodes": 300,
+          "success_rate": 1.0,
+          "mean_return": 0.87,
+          "mean_steps": 5
+        },
+        "unseen-triple-fault": {
+          "successes": 300,
+          "episodes": 300,
+          "success_rate": 1.0,
+          "mean_return": 1.2,
+          "mean_steps": 5
+        }
+      },
+      "random": {
+        "seen-combinations": {
+          "successes": 22,
+          "episodes": 300,
+          "success_rate": 0.07333333333333333,
+          "mean_return": -1.1606833333333333,
+          "mean_steps": 7.433333333333334
+        },
+        "unseen-triple-fault": {
+          "successes": 0,
+          "episodes": 300,
+          "success_rate": 0.0,
+          "mean_return": -1.2972166666666667,
+          "mean_steps": 6.626666666666667
+        }
+      }
+    },
+    "learning_curve": [
+      {
+        "episode": 500,
+        "success_rate": 0.11
+      },
+      {
+        "episode": 1000,
+        "success_rate": 0.184
+      },
+      {
+        "episode": 1500,
+        "success_rate": 0.26
+      },
+      {
+        "episode": 2000,
+        "success_rate": 0.26
+      },
+      {
+        "episode": 2500,
+        "success_rate": 0.316
+      },
+      {
+        "episode": 3000,
+        "success_rate": 0.346
+      },
+      {
+        "episode": 3500,
+        "success_rate": 0.366
+      },
+      {
+        "episode": 4000,
+        "success_rate": 0.458
+      },
+      {
+        "episode": 4500,
+        "success_rate": 0.474
+      },
+      {
+        "episode": 5000,
+        "success_rate": 0.516
+      },
+      {
+        "episode": 5500,
+        "success_rate": 0.526
+      },
+      {
+        "episode": 6000,
+        "success_rate": 0.58
+      },
+      {
+        "episode": 6500,
+        "success_rate": 0.606
+      },
+      {
+        "episode": 7000,
+        "success_rate": 0.654
+      },
+      {
+        "episode": 7500,
+        "success_rate": 0.66
+      },
+      {
+        "episode": 8000,
+        "success_rate": 0.718
+      },
+      {
+        "episode": 8500,
+        "success_rate": 0.77
+      },
+      {
+        "episode": 9000,
+        "success_rate": 0.798
+      },
+      {
+        "episode": 9500,
+        "success_rate": 0.806
+      },
+      {
+        "episode": 10000,
+        "success_rate": 0.874
+      },
+      {
+        "episode": 10500,
+        "success_rate": 0.854
+      },
+      {
+        "episode": 11000,
+        "success_rate": 0.906
+      },
+      {
+        "episode": 11500,
+        "success_rate": 0.924
+      },
+      {
+        "episode": 12000,
+        "success_rate": 0.924
+      }
+    ],
+    "policy_frozen_during_evaluation": true
+  },
+  {
+    "experiment": "multi-fault partial observation simulator",
+    "training_seed": 91,
+    "training_episodes": 12000,
+    "training_seconds": 0.30409970599998815,
+    "heldout_scenarios_per_split": 300,
+    "evaluation_seed_start": 1099511627776,
+    "train_masks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "unseen_mask": 7,
+    "policy_states": 117,
+    "evaluation": {
+      "learned": {
+        "seen-combinations": {
+          "successes": 298,
+          "episodes": 300,
+          "success_rate": 0.9933333333333333,
+          "mean_return": 0.9199666666666666,
+          "mean_steps": 7.3933333333333335
+        },
+        "unseen-triple-fault": {
+          "successes": 288,
+          "episodes": 300,
+          "success_rate": 0.96,
+          "mean_return": 0.9393833333333333,
+          "mean_steps": 9.236666666666666
+        }
+      },
+      "scripted": {
+        "seen-combinations": {
+          "successes": 300,
+          "episodes": 300,
+          "success_rate": 1.0,
+          "mean_return": 0.87,
+          "mean_steps": 5
+        },
+        "unseen-triple-fault": {
+          "successes": 300,
+          "episodes": 300,
+          "success_rate": 1.0,
+          "mean_return": 1.2,
+          "mean_steps": 5
+        }
+      },
+      "random": {
+        "seen-combinations": {
+          "successes": 6,
+          "episodes": 300,
+          "success_rate": 0.02,
+          "mean_return": -1.2697333333333334,
+          "mean_steps": 6.86
+        },
+        "unseen-triple-fault": {
+          "successes": 1,
+          "episodes": 300,
+          "success_rate": 0.0033333333333333335,
+          "mean_return": -1.30085,
+          "mean_steps": 6.43
+        }
+      }
+    },
+    "learning_curve": [
+      {
+        "episode": 500,
+        "success_rate": 0.134
+      },
+      {
+        "episode": 1000,
+        "success_rate": 0.212
+      },
+      {
+        "episode": 1500,
+        "success_rate": 0.244
+      },
+      {
+        "episode": 2000,
+        "success_rate": 0.244
+      },
+      {
+        "episode": 2500,
+        "success_rate": 0.308
+      },
+      {
+        "episode": 3000,
+        "success_rate": 0.354
+      },
+      {
+        "episode": 3500,
+        "success_rate": 0.394
+      },
+      {
+        "episode": 4000,
+        "success_rate": 0.446
+      },
+      {
+        "episode": 4500,
+        "success_rate": 0.478
+      },
+      {
+        "episode": 5000,
+        "success_rate": 0.506
+      },
+      {
+        "episode": 5500,
+        "success_rate": 0.528
+      },
+      {
+        "episode": 6000,
+        "success_rate": 0.578
+      },
+      {
+        "episode": 6500,
+        "success_rate": 0.572
+      },
+      {
+        "episode": 7000,
+        "success_rate": 0.644
+      },
+      {
+        "episode": 7500,
+        "success_rate": 0.682
+      },
+      {
+        "episode": 8000,
+        "success_rate": 0.706
+      },
+      {
+        "episode": 8500,
+        "success_rate": 0.762
+      },
+      {
+        "episode": 9000,
+        "success_rate": 0.748
+      },
+      {
+        "episode": 9500,
+        "success_rate": 0.824
+      },
+      {
+        "episode": 10000,
+        "success_rate": 0.86
+      },
+      {
+        "episode": 10500,
+        "success_rate": 0.88
+      },
+      {
+        "episode": 11000,
+        "success_rate": 0.91
+      },
+      {
+        "episode": 11500,
+        "success_rate": 0.914
+      },
+      {
+        "episode": 12000,
+        "success_rate": 0.918
+      }
+    ],
+    "policy_frozen_during_evaluation": true
+  }
+]

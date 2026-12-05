@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentforge-local"
+version = "1.0.0rc2"
+description = "Local incident recovery benchmark and agent evaluation framework"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+api = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1"]
+rl = ["gymnasium>=1.0,<2"]
+dev = ["pytest>=8,<10", "httpx>=0.27,<1"]
+monitor = ["psutil>=6,<8"]
+browser = ["playwright>=1.49,<2"]
+
+[project.scripts]
+agentforge = "agentforge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agentforge*"]
+
+[tool.setuptools.package-data]
+agentforge = ["task_assets/*/*", "dashboard.html", "rl_reference.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

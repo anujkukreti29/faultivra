@@ -1,0 +1,34 @@
+...F....F................sssss                                           [100%]
+=================================== FAILURES ===================================
+___________________ test_oracle_noop[0-memory-leak-recovery] ___________________
+
+task = 'memory-leak-recovery', seed = 0
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-3/test_oracle_noop_0_memory_leak0')
+
+    @pytest.mark.parametrize('task',TASKS)
+    @pytest.mark.parametrize('seed',[0,17,42])
+    def test_oracle_noop(task,seed,tmp_path):
+        out=validate_task(task,seed,'native',tmp_path)
+>       assert out['valid']; assert out['oracle']['reward']==1; assert out['noop']['reward']<1
+        ^^^^^^^^^^^^^^^^^^^
+E       assert False
+
+tests/test_core.py:15: AssertionError
+__________________ test_oracle_noop[17-memory-leak-recovery] ___________________
+
+task = 'memory-leak-recovery', seed = 17
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-3/test_oracle_noop_17_memory_lea0')
+
+    @pytest.mark.parametrize('task',TASKS)
+    @pytest.mark.parametrize('seed',[0,17,42])
+    def test_oracle_noop(task,seed,tmp_path):
+        out=validate_task(task,seed,'native',tmp_path)
+>       assert out['valid']; assert out['oracle']['reward']==1; assert out['noop']['reward']<1
+        ^^^^^^^^^^^^^^^^^^^
+E       assert False
+
+tests/test_core.py:15: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_core.py::test_oracle_noop[0-memory-leak-recovery] - assert False
+FAILED tests/test_core.py::test_oracle_noop[17-memory-leak-recovery] - assert False
+2 failed, 23 passed, 5 skipped, 70 deselected in 230.75s (0:03:50)

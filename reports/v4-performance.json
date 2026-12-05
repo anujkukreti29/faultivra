@@ -1,0 +1,95 @@
+{
+  "conditions": "same current Linux container, Python 3.13.5; matched tasks/seeds; background system load uncontrolled; verifier probes changed; duration excludes admission lock wait",
+  "metrics": {
+    "v0.3": {
+      "oracle": {
+        "duration_sec": {
+          "n": 27,
+          "min": 0.9387,
+          "median": 2.7779,
+          "max": 5.3145
+        },
+        "verification_sec": {
+          "n": 27,
+          "min": 0.0011,
+          "median": 1.8473,
+          "max": 4.3321
+        }
+      },
+      "noop": {
+        "duration_sec": {
+          "n": 27,
+          "min": 0.0097,
+          "median": 1.8636,
+          "max": 4.0574
+        },
+        "verification_sec": {
+          "n": 27,
+          "min": 0.0012,
+          "median": 1.8533,
+          "max": 4.0493
+        }
+      }
+    },
+    "v0.4_matched": {
+      "oracle": {
+        "duration_sec": {
+          "n": 27,
+          "min": 0.8379,
+          "median": 2.7683,
+          "max": 6.206
+        },
+        "verification_sec": {
+          "n": 27,
+          "min": 0.0011,
+          "median": 1.8508,
+          "max": 4.731
+        }
+      },
+      "noop": {
+        "duration_sec": {
+          "n": 27,
+          "min": 0.0103,
+          "median": 1.7501,
+          "max": 3.7752
+        },
+        "verification_sec": {
+          "n": 27,
+          "min": 0.0009,
+          "median": 1.7428,
+          "max": 3.7684
+        }
+      }
+    },
+    "v0.4_all": {
+      "oracle": {
+        "duration_sec": {
+          "n": 30,
+          "min": 0.8379,
+          "median": 2.77895,
+          "max": 6.206
+        },
+        "verification_sec": {
+          "n": 30,
+          "min": 0.0011,
+          "median": 1.8871,
+          "max": 4.731
+        }
+      },
+      "noop": {
+        "duration_sec": {
+          "n": 30,
+          "min": 0.0103,
+          "median": 1.81355,
+          "max": 3.7752
+        },
+        "verification_sec": {
+          "n": 30,
+          "min": 0.0009,
+          "median": 1.8016,
+          "max": 3.7684
+        }
+      }
+    }
+  }
+}

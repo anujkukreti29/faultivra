@@ -1,0 +1,4 @@
+id = "cache-consistency-recovery"
+version = "1.0.0"
+category = "application"
+instruction = "Repair stale reads in app.py. The CLI receives a JSON array of get/set operations (id, value for set). Get returns the integer balance; set commits the new value and returns true. A read after a write must reflect the new value, including repeated reads. Keep initial data intact; verification exercises fresh disposable databases."

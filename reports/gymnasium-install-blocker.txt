@@ -1,0 +1,6 @@
+Using Python 3.13.5 environment at: /opt/pyvenv
+error: Failed to fetch: `https://pypi.org/simple/gymnasium/`
+  Caused by: error sending request for url (https://pypi.org/simple/gymnasium/)
+  Caused by: client error (Connect)
+  Caused by: dns error
+  Caused by: failed to lookup address information: Temporary failure in name resolution

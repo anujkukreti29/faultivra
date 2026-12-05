@@ -1,0 +1,4 @@
+id = "background-job-recovery"
+version = "1.0.0"
+category = "jobs"
+instruction = "Repair worker.py and recover the queue in data.db. Each pending job must create exactly one receipt with the same amount_cents, then become done. Previously completed receipts must not be duplicated or changed. Worker must be transactional, retry-safe, and handle newly inserted jobs. Run python worker.py to process the backlog. Preserve all jobs and receipts."

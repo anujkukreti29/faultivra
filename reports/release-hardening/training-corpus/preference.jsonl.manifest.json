@@ -1,0 +1,12 @@
+{
+  "schema": "agentforge-training-v2",
+  "kind": "preference",
+  "records": 9,
+  "splits": {
+    "train": 9
+  },
+  "exclusions": {},
+  "eligibility": "Known synthetic diagnostic actions and explicit reviewed training-task demonstrations; no Oracle or unreviewed LLM logs. Designated training tasks are not held-out tasks.",
+  "sha256": "be37a87edc8b5f33c99847e919dcd00b633ebae436776670ef1cebe75f100ff9",
+  "path": "/mnt/data/stable-evidence/training-corpus-verified/preference.jsonl"
+}

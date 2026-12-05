@@ -1,0 +1,26 @@
+{
+  "oracle_duration_sec": {
+    "rc2_median_seconds": 2.9409,
+    "current_median_seconds": 2.8432,
+    "change_percent": -3.32211227855419,
+    "samples_per_run": 45
+  },
+  "oracle_verification_sec": {
+    "rc2_median_seconds": 1.975,
+    "current_median_seconds": 1.8668,
+    "change_percent": -5.478481012658232,
+    "samples_per_run": 45
+  },
+  "noop_duration_sec": {
+    "rc2_median_seconds": 1.9667,
+    "current_median_seconds": 1.8739,
+    "change_percent": -4.718564092134036,
+    "samples_per_run": 45
+  },
+  "noop_verification_sec": {
+    "rc2_median_seconds": 1.9506,
+    "current_median_seconds": 1.8587,
+    "change_percent": -4.71137086024812,
+    "samples_per_run": 45
+  }
+}

@@ -1,0 +1,5 @@
+id = "deployment-rollback-recovery"
+version = "1.0.0"
+category = "deployment"
+instruction = "A broken release multiplies stored amounts. Restore the stable deployment without rewriting persistent data."
+efficiency_budget_sec = 90.0

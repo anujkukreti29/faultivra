@@ -1,0 +1,4 @@
+id = "transaction-atomicity-recovery"
+version = "1.0.0"
+category = "application"
+instruction = "Repair non-atomic bank transfers in app.py. The CLI receives a JSON array of transfers (source, target, amount); returns booleans indicating success. Debit and credit must commit together; invalid destination or insufficient funds must leave both balances unchanged. Preserve initial data; tests use disposable databases."

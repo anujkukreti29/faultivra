@@ -1,0 +1,26 @@
+{
+  "docker-security": {
+    "status": "blocked",
+    "reason": "Autonomous execution disabled: Docker daemon unavailable"
+  },
+  "docker-baselines": {
+    "status": "blocked",
+    "reason": "required live security acceptance unavailable"
+  },
+  "canonical-gym": {
+    "status": "blocked",
+    "reason": "required live security acceptance unavailable"
+  },
+  "autonomous-recovery": {
+    "status": "blocked",
+    "reason": "required live security acceptance unavailable"
+  },
+  "target-performance": {
+    "status": "blocked",
+    "reason": "required live security acceptance unavailable"
+  },
+  "autonomous-browser": {
+    "status": "blocked",
+    "reason": "required live security acceptance unavailable"
+  }
+}

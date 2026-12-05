@@ -1,0 +1,37 @@
+{
+  "note": "matched task/seed/agent, same reported Linux environment, host load uncontrolled and initial concurrent packaging contention; not a controlled speedup claim",
+  "metrics": [
+    {
+      "agent": "oracle",
+      "metric": "duration_sec",
+      "n": 45,
+      "rc1_median": 2.782,
+      "hardening_median": 2.9409,
+      "change_percent": 5.711718188353698
+    },
+    {
+      "agent": "oracle",
+      "metric": "verification_sec",
+      "n": 45,
+      "rc1_median": 1.8573,
+      "hardening_median": 1.975,
+      "change_percent": 6.337156086792661
+    },
+    {
+      "agent": "noop",
+      "metric": "duration_sec",
+      "n": 45,
+      "rc1_median": 1.8824,
+      "hardening_median": 1.9667,
+      "change_percent": 4.47832554186145
+    },
+    {
+      "agent": "noop",
+      "metric": "verification_sec",
+      "n": 45,
+      "rc1_median": 1.8748,
+      "hardening_median": 1.9506,
+      "change_percent": 4.043097930445905
+    }
+  ]
+}

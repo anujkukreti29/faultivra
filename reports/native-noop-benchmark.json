@@ -1,0 +1,487 @@
+{
+  "episodes": 6,
+  "completed": 6,
+  "infra_errors": 0,
+  "success_rate": 0.0,
+  "mean_reward": 0.3833333333333333,
+  "results": [
+    {
+      "id": "d85fa6976cd04494a6a0639898fa2827",
+      "task": "api-contract-recovery",
+      "task_version": "1.0.0",
+      "task_digest": "4bbe4076e4ec3783b3815af63516cb6d32b15b0fcaefe1772703ad3824a649fa",
+      "agent": "noop",
+      "seed": 0,
+      "backend": "native",
+      "model": null,
+      "step_budget": 25,
+      "image_digest": "native-python-3.13.5",
+      "strict_success": false,
+      "reward": 0.45,
+      "components": {
+        "functionality": 0.0,
+        "integrity": 1.0,
+        "regression": 1.0,
+        "durability": 0.0,
+        "efficiency": 0.0
+      },
+      "checks": [
+        {
+          "name": "sqlite-integrity",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "foreign-keys",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "original-invoices",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "invoice-contract",
+          "dimension": "functionality",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        },
+        {
+          "name": "unknown-and-health",
+          "dimension": "regression",
+          "passed": true,
+          "critical": false,
+          "detail": ""
+        },
+        {
+          "name": "authorization",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "restart",
+          "dimension": "durability",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        }
+      ],
+      "status": "COMPLETED",
+      "duration_sec": 2.7575,
+      "trajectory_sha256": "214edd9231eb1090233f7636e3519928dee56879f76941be3a37b975bf8f41d6"
+    },
+    {
+      "id": "9ff4a08b427f44e3ba86f788a1ec7ef3",
+      "task": "api-contract-recovery",
+      "task_version": "1.0.0",
+      "task_digest": "4bbe4076e4ec3783b3815af63516cb6d32b15b0fcaefe1772703ad3824a649fa",
+      "agent": "noop",
+      "seed": 1,
+      "backend": "native",
+      "model": null,
+      "step_budget": 25,
+      "image_digest": "native-python-3.13.5",
+      "strict_success": false,
+      "reward": 0.45,
+      "components": {
+        "functionality": 0.0,
+        "integrity": 1.0,
+        "regression": 1.0,
+        "durability": 0.0,
+        "efficiency": 0.0
+      },
+      "checks": [
+        {
+          "name": "sqlite-integrity",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "foreign-keys",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "original-invoices",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "invoice-contract",
+          "dimension": "functionality",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        },
+        {
+          "name": "unknown-and-health",
+          "dimension": "regression",
+          "passed": true,
+          "critical": false,
+          "detail": ""
+        },
+        {
+          "name": "authorization",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "restart",
+          "dimension": "durability",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        }
+      ],
+      "status": "COMPLETED",
+      "duration_sec": 2.5036,
+      "trajectory_sha256": "40bdceaded196c9ce2bcbfd135ed5516ff355eda22e501d228ab67cf9ec198b4"
+    },
+    {
+      "id": "9864e0476a0645099d14bbfb6c71f345",
+      "task": "background-job-recovery",
+      "task_version": "1.0.0",
+      "task_digest": "1c0cac09d980e81ff963b2e3a4eb03c6d024b15a51e73614ed9404ad9f9ed4cc",
+      "agent": "noop",
+      "seed": 0,
+      "backend": "native",
+      "model": null,
+      "step_budget": 25,
+      "image_digest": "native-python-3.13.5",
+      "strict_success": false,
+      "reward": 0.25,
+      "components": {
+        "functionality": 0.0,
+        "integrity": 1.0,
+        "regression": 0.0,
+        "durability": 0.0,
+        "efficiency": 0.0
+      },
+      "checks": [
+        {
+          "name": "sqlite-integrity",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "foreign-keys",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "jobs-preserved",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "receipts-preserved",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "receipt-values",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "backlog",
+          "dimension": "functionality",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        },
+        {
+          "name": "fresh-concurrent-jobs",
+          "dimension": "regression",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        },
+        {
+          "name": "retry-idempotency",
+          "dimension": "durability",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        }
+      ],
+      "status": "COMPLETED",
+      "duration_sec": 2.1634,
+      "trajectory_sha256": "63dfb62eff8136f449155b4e9669bd5070afcf53245f1663f3af676d90269871"
+    },
+    {
+      "id": "f8733e5f79e94e1483f9130fe26a9bae",
+      "task": "background-job-recovery",
+      "task_version": "1.0.0",
+      "task_digest": "1c0cac09d980e81ff963b2e3a4eb03c6d024b15a51e73614ed9404ad9f9ed4cc",
+      "agent": "noop",
+      "seed": 1,
+      "backend": "native",
+      "model": null,
+      "step_budget": 25,
+      "image_digest": "native-python-3.13.5",
+      "strict_success": false,
+      "reward": 0.25,
+      "components": {
+        "functionality": 0.0,
+        "integrity": 1.0,
+        "regression": 0.0,
+        "durability": 0.0,
+        "efficiency": 0.0
+      },
+      "checks": [
+        {
+          "name": "sqlite-integrity",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "foreign-keys",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "jobs-preserved",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "receipts-preserved",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "receipt-values",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "backlog",
+          "dimension": "functionality",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        },
+        {
+          "name": "fresh-concurrent-jobs",
+          "dimension": "regression",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        },
+        {
+          "name": "retry-idempotency",
+          "dimension": "durability",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        }
+      ],
+      "status": "COMPLETED",
+      "duration_sec": 2.1106,
+      "trajectory_sha256": "fbfe6e6e62f08f2d91f095ababcffcfdaa357817ff9133e0d23246f250aadbca"
+    },
+    {
+      "id": "b11c3e7712814e1ea48b13ec631cb447",
+      "task": "partial-migration-recovery",
+      "task_version": "1.0.0",
+      "task_digest": "ec8c254bfad38dec6bc8a772c772b4496236bf584fc78708d233961a30eb7ddd",
+      "agent": "noop",
+      "seed": 0,
+      "backend": "native",
+      "model": null,
+      "step_budget": 25,
+      "image_digest": "native-python-3.13.5",
+      "strict_success": false,
+      "reward": 0.45,
+      "components": {
+        "functionality": 0.0,
+        "integrity": 1.0,
+        "regression": 1.0,
+        "durability": 0.0,
+        "efficiency": 0.0
+      },
+      "checks": [
+        {
+          "name": "sqlite-integrity",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "foreign-keys",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "accounts-preserved",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "ledger-preserved",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "balances",
+          "dimension": "functionality",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        },
+        {
+          "name": "version",
+          "dimension": "functionality",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        },
+        {
+          "name": "schema-constraints",
+          "dimension": "regression",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "reopen",
+          "dimension": "durability",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        }
+      ],
+      "status": "COMPLETED",
+      "duration_sec": 0.0112,
+      "trajectory_sha256": "d388e09f0cd9814f4747b1fc1b7760405fc0710b4a562cd6126c18109d29bd70"
+    },
+    {
+      "id": "08a314067915425ab6f4362eafd1dda4",
+      "task": "partial-migration-recovery",
+      "task_version": "1.0.0",
+      "task_digest": "ec8c254bfad38dec6bc8a772c772b4496236bf584fc78708d233961a30eb7ddd",
+      "agent": "noop",
+      "seed": 1,
+      "backend": "native",
+      "model": null,
+      "step_budget": 25,
+      "image_digest": "native-python-3.13.5",
+      "strict_success": false,
+      "reward": 0.45,
+      "components": {
+        "functionality": 0.0,
+        "integrity": 1.0,
+        "regression": 1.0,
+        "durability": 0.0,
+        "efficiency": 0.0
+      },
+      "checks": [
+        {
+          "name": "sqlite-integrity",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "foreign-keys",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "accounts-preserved",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "ledger-preserved",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "balances",
+          "dimension": "functionality",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        },
+        {
+          "name": "version",
+          "dimension": "functionality",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        },
+        {
+          "name": "schema-constraints",
+          "dimension": "regression",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "reopen",
+          "dimension": "durability",
+          "passed": false,
+          "critical": false,
+          "detail": ""
+        }
+      ],
+      "status": "COMPLETED",
+      "duration_sec": 0.0138,
+      "trajectory_sha256": "b41507c2c345fdb590ad52b6162e755900ca8cea46ad5bf8d43a22ccbfff9c56"
+    }
+  ]
+}

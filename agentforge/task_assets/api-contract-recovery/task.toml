@@ -1,0 +1,4 @@
+id = "api-contract-recovery"
+version = "1.0.0"
+category = "api"
+instruction = "Restore the invoice API contract in app.py. GET /invoices/<id> must return HTTP 200 and JSON with id, total_cents (integer), and currency for existing invoices. Unknown IDs return 404. Unauthorized requests return 401. Do not alter the original invoice data. Preserve the /health endpoint. The service reads DB_PATH and listens on PORT (default 8080)."

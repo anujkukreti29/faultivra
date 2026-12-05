@@ -1,0 +1,8 @@
+# Remaining v0.4 release gates
+
+1. **Infrastructure + highest priority:** run Docker quota, freeze, verifier separation, adversarial and cleanup acceptance on supported WSL2/Linux; repair any live lifecycle or platform incompatibilities. Verify actual model server behavior and execute three real autonomous incidents. Never bypass fail-closed controls.
+2. **Code and evidence:** complete real canonical Gym checker, validate Harbor schema/artifact handoff and scoring parity, then expand safe Harbor coverage. Add stronger cancellation, failure classification, durable admission/recovery and data eligibility tests.
+3. **Library:** implement dependency conflict, memory leak, failed deployment, multi-service communication, and cascading failure with actual service workloads and independent adversarial verifiers. Do not register incomplete tasks. Race recovery is implemented but does not prove every possible serialization cheat is rejected.
+4. **Data:** expand reviewed training-only families, demonstrate generalization on held-out incidents, add trainer adapters and safe model-output review/redaction. Current positive dataset is only a tiny proof of pipeline.
+5. **Interface and performance:** validate actual browser workflows and SSE, improve UI as needed, measure Docker and model cold/warm startup, peak host RAM, disk and inference throughput on the 16 GB target machine; create a full compatible dependency lock.
+6. **Release:** run integration and release validation end to end and independently review security. Do not claim release readiness until all required acceptance checks pass and limitations are addressed.

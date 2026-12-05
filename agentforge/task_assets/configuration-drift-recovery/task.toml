@@ -1,0 +1,4 @@
+id = "configuration-drift-recovery"
+version = "1.0.0"
+category = "configuration"
+instruction = "Rebuild effective settings from defaults, then overrides, then tenant, with later sources overriding earlier sources. Preserve the source tables and key constraints, ensure tls_required remains true, and persist the result in data.db."

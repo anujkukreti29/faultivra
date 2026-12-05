@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "wheel": "agentforge_local-1.0.0rc2-py3-none-any.whl",
+  "bytes": 89100,
+  "result": {
+    "version": "1.0.0rc2",
+    "task_count": 15,
+    "installed_from": "/tmp/af-wheel-spkexe51/venv/lib/python3.13/site-packages/agentforge",
+    "episode": {
+      "id": "074fbf921dc944c78cbba74f0998799f",
+      "task": "configuration-drift-recovery",
+      "task_version": "1.0.0",
+      "task_digest": "62e377b84cc13c03b8e8d7be29a48e7aba0380b515db2a8830fb273341c54eab",
+      "agent": "oracle",
+      "seed": 17,
+      "backend": "native",
+      "model": null,
+      "step_budget": 25,
+      "image_digest": "native-python-3.13.5",
+      "strict_success": true,
+      "reward": 1.0,
+      "components": {
+        "functionality": 1.0,
+        "integrity": 1.0,
+        "regression": 1.0,
+        "durability": 1.0,
+        "efficiency": 1.0
+      },
+      "checks": [
+        {
+          "name": "sqlite-integrity",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "foreign-keys",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "defaults-preserved",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "overrides-preserved",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "tenant-preserved",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "effective-config",
+          "dimension": "functionality",
+          "passed": true,
+          "critical": false,
+          "detail": ""
+        },
+        {
+          "name": "tls-required",
+          "dimension": "integrity",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "effective-key",
+          "dimension": "regression",
+          "passed": true,
+          "critical": true,
+          "detail": ""
+        },
+        {
+          "name": "durable-config",
+          "dimension": "durability",
+          "passed": true,
+          "critical": false,
+          "detail": ""
+        }
+      ],
+      "verification_sec": 0.0096,
+      "efficiency_budget_sec": 60.0,
+      "status": "COMPLETED",
+      "duration_sec": 0.0612,
+      "trajectory_sha256": "236f06d681350b040e182f907c003bddc1b486bb3893117451a4359785a2e5a7"
+    }
+  }
+}

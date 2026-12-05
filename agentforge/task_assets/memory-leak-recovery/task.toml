@@ -1,0 +1,5 @@
+id = "memory-leak-recovery"
+version = "1.0.0"
+category = "memory"
+instruction = "Repair unbounded request memory growth while preserving dynamic responses in the long-running process."
+efficiency_budget_sec = 90.0

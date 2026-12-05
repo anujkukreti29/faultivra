@@ -1,0 +1,1 @@
+{"status":"blocked","command":"python scripts/browser_smoke.py --output reports/v3-browser.json","reason":"Chromium launched but Page.goto returned net::ERR_BLOCKED_BY_ADMINISTRATOR for the local API URL. No browser workflow passed."}

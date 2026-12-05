@@ -1,0 +1,14 @@
+{
+  "schema": "agentforge-training-v2",
+  "kind": "sft",
+  "records": 18,
+  "splits": {
+    "train": 18
+  },
+  "exclusions": {
+    "unsuccessful-demonstration": 9
+  },
+  "eligibility": "Known synthetic diagnostic actions and explicit reviewed training-task demonstrations; no Oracle or unreviewed LLM logs. Designated training tasks are not held-out tasks.",
+  "sha256": "4afd69eeda02a4919ddb0869c6f59a33889ea8fa5067c1194dcb6c499e37557c",
+  "path": "/mnt/data/stable-evidence/training-corpus-verified/sft.jsonl"
+}

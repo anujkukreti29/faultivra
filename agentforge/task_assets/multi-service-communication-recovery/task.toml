@@ -1,0 +1,5 @@
+id = "multi-service-communication-recovery"
+version = "1.0.0"
+category = "multiservice"
+instruction = "Restore the frontend/backend IPC protocol. The backend is a distinct process and expects the v2 envelope. Preserve dynamic forwarding."
+efficiency_budget_sec = 90.0

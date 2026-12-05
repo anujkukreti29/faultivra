@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "families": [
+    "cache-consistency-recovery",
+    "deployment-rollback-recovery",
+    "memory-leak-recovery"
+  ],
+  "seeds": [
+    17,
+    42,
+    79
+  ],
+  "episodes": 18,
+  "manifests": {
+    "offline-rl": {
+      "schema": "agentforge-training-v2",
+      "kind": "offline-rl",
+      "records": 27,
+      "splits": {
+        "train": 27
+      },
+      "exclusions": {},
+      "eligibility": "Known synthetic diagnostic actions and explicit reviewed training-task demonstrations; no Oracle or unreviewed LLM logs. Designated training tasks are not held-out tasks.",
+      "sha256": "07f1e942d15ffd62dfa761f9cb11dfcbe593c8ce46353cda32bbe704af1e4426",
+      "path": "/mnt/data/stable-evidence/training-corpus-verified/offline-rl.jsonl"
+    },
+    "sft": {
+      "schema": "agentforge-training-v2",
+      "kind": "sft",
+      "records": 18,
+      "splits": {
+        "train": 18
+      },
+      "exclusions": {
+        "unsuccessful-demonstration": 9
+      },
+      "eligibility": "Known synthetic diagnostic actions and explicit reviewed training-task demonstrations; no Oracle or unreviewed LLM logs. Designated training tasks are not held-out tasks.",
+      "sha256": "4afd69eeda02a4919ddb0869c6f59a33889ea8fa5067c1194dcb6c499e37557c",
+      "path": "/mnt/data/stable-evidence/training-corpus-verified/sft.jsonl"
+    },
+    "preference": {
+      "schema": "agentforge-training-v2",
+      "kind": "preference",
+      "records": 9,
+      "splits": {
+        "train": 9
+      },
+      "exclusions": {},
+      "eligibility": "Known synthetic diagnostic actions and explicit reviewed training-task demonstrations; no Oracle or unreviewed LLM logs. Designated training tasks are not held-out tasks.",
+      "sha256": "be37a87edc8b5f33c99847e919dcd00b633ebae436776670ef1cebe75f100ff9",
+      "path": "/mnt/data/stable-evidence/training-corpus-verified/preference.jsonl"
+    },
+    "failure-analysis": {
+      "schema": "agentforge-training-v2",
+      "kind": "failure-analysis",
+      "records": 9,
+      "splits": {
+        "train": 9
+      },
+      "exclusions": {
+        "successful-demonstration": 9
+      },
+      "eligibility": "Known synthetic diagnostic actions and explicit reviewed training-task demonstrations; no Oracle or unreviewed LLM logs. Designated training tasks are not held-out tasks.",
+      "sha256": "229e6f07d3a1b561fbdb427d9ca22848170d73eeff5d721a5bbb2742c768dd90",
+      "path": "/mnt/data/stable-evidence/training-corpus-verified/failure-analysis.jsonl"
+    }
+  }
+}

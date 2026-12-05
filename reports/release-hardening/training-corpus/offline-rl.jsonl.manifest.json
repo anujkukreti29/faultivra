@@ -1,0 +1,12 @@
+{
+  "schema": "agentforge-training-v2",
+  "kind": "offline-rl",
+  "records": 27,
+  "splits": {
+    "train": 27
+  },
+  "exclusions": {},
+  "eligibility": "Known synthetic diagnostic actions and explicit reviewed training-task demonstrations; no Oracle or unreviewed LLM logs. Designated training tasks are not held-out tasks.",
+  "sha256": "07f1e942d15ffd62dfa761f9cb11dfcbe593c8ce46353cda32bbe704af1e4426",
+  "path": "/mnt/data/stable-evidence/training-corpus-verified/offline-rl.jsonl"
+}

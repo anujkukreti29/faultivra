@@ -1,0 +1,4 @@
+id = "event-replay-recovery"
+version = "1.0.0"
+category = "event-replay"
+instruction = "Rebuild projection(account,balance) from immutable events(seq,account,delta) by summing each account. Set the single checkpoint seq to the maximum event seq. Preserve events and projection primary key."

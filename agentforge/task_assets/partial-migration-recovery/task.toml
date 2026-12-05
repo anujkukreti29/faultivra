@@ -1,0 +1,4 @@
+id = "partial-migration-recovery"
+version = "1.0.0"
+category = "database"
+instruction = "Recover the interrupted accounts migration in data.db. Populate account_balances(account_id INTEGER PRIMARY KEY REFERENCES accounts(id), balance_cents INTEGER NOT NULL) from the sum of each account's ledger entries, including accounts with no entries. Preserve all accounts and ledger rows. Mark schema version 2 in schema_version (single integer version). Ensure foreign key and integrity checks pass."

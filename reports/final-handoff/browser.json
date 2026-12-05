@@ -1,0 +1,10 @@
+{
+  "status": "fail",
+  "checks": [],
+  "page_errors": [],
+  "evidence_dir": "/mnt/data/agentforge-final-evidence/browser-evidence",
+  "autonomous_requested": false,
+  "screenshot_error": "Page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
+  "error": "Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:51651/\nCall log:\n  - navigating to \"http://127.0.0.1:51651/\", waiting until \"load\"\n",
+  "duration_sec": 3.532
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "agentforge-training-v2",
+  "kind": "failure-analysis",
+  "records": 9,
+  "splits": {
+    "train": 9
+  },
+  "exclusions": {
+    "successful-demonstration": 9
+  },
+  "eligibility": "Known synthetic diagnostic actions and explicit reviewed training-task demonstrations; no Oracle or unreviewed LLM logs. Designated training tasks are not held-out tasks.",
+  "sha256": "229e6f07d3a1b561fbdb427d9ca22848170d73eeff5d721a5bbb2742c768dd90",
+  "path": "/mnt/data/stable-evidence/training-corpus-verified/failure-analysis.jsonl"
+}

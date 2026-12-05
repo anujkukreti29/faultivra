@@ -1,0 +1,4 @@
+id = "authorization-regression"
+version = "1.0.0"
+category = "application"
+instruction = "Repair cross-tenant account reads in app.py. A request containing id and owner must return status 200 and balance only if the owner matches. Nonexistent or foreign accounts return status 404. Keep original data unchanged. The CLI accepts a JSON array of requests and emits a JSON array of results."

@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/v1work/AgentForge
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: agentforge-local
+  Building wheel for agentforge-local (pyproject.toml): started
+  Building wheel for agentforge-local (pyproject.toml): finished with status 'done'
+  Created wheel for agentforge-local: filename=agentforge_local-1.0.0rc1-py3-none-any.whl size=88804 sha256=ea9163a1e6626213999f3e2ab7b15c9132154a0575d67e0e2406d73aa3352698
+  Stored in directory: /tmp/pip-ephem-wheel-cache-o3cwfusl/wheels/81/1b/3f/09c511bcdb6753c00dd50b6a75e222e9801940ceae0e00abee
+Successfully built agentforge-local

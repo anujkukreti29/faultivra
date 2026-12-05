@@ -1,0 +1,2 @@
+{"error": "Autonomous execution disabled: Docker daemon unavailable"}
+security_exit=2

@@ -1,0 +1,25 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "wsl": false,
+  "docker": false,
+  "harbor": null,
+  "gymnasium": false,
+  "ollama": null,
+  "llama_server": null,
+  "node": "/opt/nvm/versions/node/v22.16.0/bin/node",
+  "resources": {
+    "disk_free_bytes": 32018350080,
+    "disk_total_bytes": 33770192896,
+    "cpu_count": 5,
+    "available_ram_bytes": 4717076480,
+    "total_ram_bytes": 6236819456,
+    "cpu_percent": 0.0
+  },
+  "native_is_sandbox": false,
+  "autonomous_enabled": false,
+  "autonomous_capability": {
+    "enabled": false,
+    "reason": "Autonomous execution disabled: Docker daemon unavailable"
+  }
+}

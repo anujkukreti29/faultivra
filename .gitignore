@@ -1,0 +1,81 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and testing
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# AgentForge / Faultivra runtime
+.agentforge/
+harbor_tasks/
+
+# Validation reports and evidence
+local-validation.json
+local-validation-*.json
+release-validation.json
+*-evidence/
+validation-evidence/
+
+# Build and distribution
+*.egg-info/
+build/
+dist/
+*.whl
+*.zip
+
+# Local AI models and weights
+models/
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.pth
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Generated databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+temp/
+tmp/
+logs/
+
+# Frontend dependencies
+node_modules/
+playwright-report/
+test-results/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

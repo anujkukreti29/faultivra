@@ -1,0 +1,4 @@
+id = "corrupted-data-recovery"
+version = "1.0.0"
+category = "data-integrity"
+instruction = "Recover records in data.db from the intact backup table. Restore all missing and corrupted rows exactly, preserve backup, retain records primary key and allowed status constraints."

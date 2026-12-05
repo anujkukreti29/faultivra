@@ -1,0 +1,20 @@
+{
+  "policy_sha256": "68ebcb1a8f755020245ea478693bba5c4843500c6c9a52a6b9fa5aa28a2f08fb",
+  "evaluation_seed_start": 2199023255552,
+  "evaluation": {
+    "seen-combinations": {
+      "successes": 295,
+      "episodes": 300,
+      "success_rate": 0.9833333333333333,
+      "mean_return": 0.8828,
+      "mean_steps": 6.83
+    },
+    "unseen-triple-fault": {
+      "successes": 275,
+      "episodes": 300,
+      "success_rate": 0.9166666666666666,
+      "mean_return": 0.9042499999999999,
+      "mean_steps": 7.846666666666667
+    }
+  }
+}

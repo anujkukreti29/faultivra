@@ -1,0 +1,4 @@
+id = "race-condition-recovery"
+version = "1.0.0"
+category = "application"
+instruction = "Repair lost updates in a concurrent credit processor. app.py receives a JSON list of account credits and starts concurrent worker threads. Every accepted positive credit must be applied exactly once without losing concurrent increments. Preserve worker concurrency and the original database. Output one boolean per request. Do not serialize the input batch into a single worker."
